@@ -1,0 +1,205 @@
+* body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f8f8;
+}
+
+.subtext {
+  font-size: 16px;
+  margin-bottom: 5px;
+  color: #ffa62b;
+  font-weight: 600;
+}
+
+.blog {
+    font-size: 54px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: black
+}
+
+.text5 {
+  font-size: 54px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.col-4 {
+  max-width: 450px;
+}
+
+.construction {
+  font-size: 24px;
+  margin-top: 12px;
+  margin-bottom: 0;
+  font-weight: 400;
+  max-width: 350px;
+  line-height: 1.5;
+}
+
+
+.text1 {
+  font-size: 16px;
+  line-height: 1.8;
+  font-weight: 400;
+  color: #999999;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  max-width: 300px;
+}
+
+.text2{
+  margin-top: 12px;
+}
+
+.fa-solid {
+  color: #ffa62b;
+}
+
+.thumb {
+  position: relative;
+  line-height: 0;
+}
+.image {
+  display: block;
+  width: 410px;
+  height: auto;
+}
+
+.date {
+  position: absolute;
+  left: 16px;
+  bottom: 0px;
+  background: #3b4047;
+  color: #fff;
+  width: 70px;
+  height: 90px;
+  padding: 15px 0;
+  line-height: 1.0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  z-index: 2;
+}
+.date p {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 200;
+}
+
+.box {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+  padding: 0;
+  width: auto;
+}
+
+.text2 {
+  padding: 24px;
+}
+
+.row-blog {
+  display: flex;
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.comment{
+  color: #ffa62b;
+}
+
+
+.container{
+  width: 1140px;
+  margin: 0;
+  padding: o;
+}
+
+
+
+.team-staff {
+color: #FFA62B;
+font-weight: 600;
+}
+
+.qualified {
+    font-size: 54px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+.staff {
+  width: 100%;
+  height: 420px;  
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.text {
+      font-size: 16px;
+    line-height: 1.8;
+    font-weight: 400;
+    color: rgb(153, 153, 153);
+}
+
+.name 
+{
+  font-size: 20px;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 0.8);
+}
+
+.informations {
+  background-color: white;
+  padding: 16px;
+}
+
+.icons {
+  position: absolute;
+  bottom: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  left: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.4s;
+}
+
+.box {
+  position: relative;
+  transition: 0.4s;
+}
+
+.icon-body {
+  background-color: #565A61;
+  border-radius: 50%;
+  padding: 8px 10px;
+  color: white;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box:hover>.icons {
+  opacity: 1;
+  visibility: visible;
+}
+
+.icon-body:hover {
+  background-color: #FFA62B;
+}
+ 
+.box:hover>.informations {
+  background-color: #FFA62B;
+}
+
+.construction:hover {
+  color: orange;
+  cursor: pointer; /* istəsən maus üzərində pointer effekti də verə bilərsən */
+  transition: color 0.3s ease; /* rəngin yumşaq dəyişməsi üçün */
+}
